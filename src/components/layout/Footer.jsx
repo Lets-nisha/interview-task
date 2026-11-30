@@ -6,7 +6,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="site-footer">
+    <footer className="site-footer" id="contact">
       <div className="site-footer__inner">
         
         <div className="site-footer__banner">
